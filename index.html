@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Proyecto Final Spa</title>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css" />
+	<link rel="stylesheet" href="estilo.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+		integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+		crossorigin="anonymous" referrerpolicy="no-referrer" />
+	<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/ResponsiveSlides.js/1.55/responsiveslides.min.js"></script>
+</head>
+
+<body>
+	<header id="inicio" class="encabezado">
+		<div class="barra_superior">
+			<div class="ancho contenedor_contacto">
+				<div class="dato_contacto">
+					<i class="fa-solid fa-house"></i>
+					<span>241 Taxi, newyork 10012, USA</span>
+				</div>
+				<a class="dato_contacto" href="mailto:info@example.com">
+					<i class="fa-solid fa-envelope"></i>
+					<span>info@example.com</span>
+				</a>
+				<a class="dato_contacto" href="tel:+44567890123">
+					<i class="fa-solid fa-phone-volume"></i>
+					<span>+44 567 890123</span>
+				</a>
+			</div>
+		</div>
+
+		<div class="barra_navegacion">
+			<div class="ancho contenedor_navegacion">
+				<a class="enlace_logo" href="index.html">
+					<img class="logo_imagen" src="img/logo_SPA.png" alt="Spa Massage Salon">
+				</a>
+
+				<button type="button" id="boton_menu" class="boton_menu" aria-label="Abrir menú">
+					<i class="fa-solid fa-bars"></i>
+				</button>
+
+				<nav class="navegacion_principal" aria-label="Menú principal">
+					<ul class="lista_menu">
+						<li><a class="enlace_menu" href="index.html" aria-current="page">HOME</a></li>
+						<li><a class="enlace_menu" href="#about">ABOUT</a></li>
+						<li><a class="enlace_menu" href="#services">SERVICES</a></li>
+						<li><a class="enlace_menu" href="#projects">PROJECTS</a></li>
+						<li><a class="enlace_menu" href="#team">TEAM</a></li>
+						<li><a class="enlace_menu" href="#news">NEWS</a></li>
+						<li><a class="enlace_menu" href="#contact">CONTACT US</a></li>
+					</ul>
+				</nav>
+			</div>
+		</div>
+	</header>
+
+	<section class="seccion_slide">
+		<div class="callbacks_container">
+			<ul class="rslides" id="slider4">
+				<li>
+					<img class="imagen_slide" src="img/slide1.jpg" alt="Spa massage">
+					<div class="contenedor_cuadro">
+						<div class="ancho">
+							<div class="cuadro_slide">
+								<h1 class="titulo_slide">GIVE YOURSELF A MOMENT OF RELAXATION WELLNESS HAPPINESS.</h1>
+								<div class="linea_divisora">
+									<div class="linea_rosa"></div>
+								</div>
+								<p class="subtitulo_slide">OUR SERVICES AND PRODUCTS.</p>
+								<div class="botones_slide">
+									<a class="boton_primario" href="#services">Our Services</a>
+									<a class="boton_secundario" href="#contact">Request Quote</a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</li>
+				<li>
+					<img class="imagen_slide" src="img/slide2.jpg" alt="Spa relaxation">
+					<div class="contenedor_cuadro">
+						<div class="ancho">
+							<div class="cuadro_slide">
+								<h2 class="titulo_slide">DISCOVER NATURAL HARMONY FOR BODY AND MIND.</h2>
+								<div class="linea_divisora">
+									<div class="linea_rosa"></div>
+								</div>
+								<p class="subtitulo_slide">EXCLUSIVE MASSAGE &amp; BEAUTY RITUALS.</p>
+								<div class="botones_slide">
+									<a class="boton_primario" href="#services">Our Services</a>
+									<a class="boton_secundario" href="#contact">Request Quote</a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</li>
+				<li>
+					<img class="imagen_slide" src="img/slide3.jpg" alt="Spa treatment">
+					<div class="contenedor_cuadro">
+						<div class="ancho">
+							<div class="cuadro_slide">
+								<h2 class="titulo_slide">REJUVENATE YOUR SKIN WITH LUXURY CARE.</h2>
+								<div class="linea_divisora">
+									<div class="linea_rosa"></div>
+								</div>
+								<p class="subtitulo_slide">PROFESSIONAL WELLNESS TREATMENTS.</p>
+								<div class="botones_slide">
+									<a class="boton_primario" href="#services">Our Services</a>
+									<a class="boton_secundario" href="#contact">Request Quote</a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</li>
+			</ul>
+		</div>
+	</section>
+
+	<section class="seccion_acerca" id="about">
+		<div class="ancho">
+			<h2 class="titulo_seccion centrar">Spa - Beauty Salon and Spa</h2>
+			<div class="linea_seccion">
+				<div class="linea_rosa_centro"></div>
+			</div>
+
+			<div class="contenedor_acerca">
+				<div class="imagen_acerca">
+					<img src="img/spa3.jpeg" alt="Spa massage">
+				</div>
+				<div class="contenido_acerca">
+					<h3 class="subtitulo_acerca">About our Wellness and Spa.</h3>
+					<p class="texto_acerca">
+						Practiced for thousands of years, meditation is a tool for rediscovering the body's own inner
+						intelligence. Primordial Sound Meditation uses individually selected sounds of nature called
+						mantras to disconnect us from the activity of life. Practicing Meditation on a daily basis will
+						help you.
+					</p>
+					<a href="#" class="boton_modal" id="boton_modal">Know More</a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="seccion_servicios" id="services">
+		<div class="ancho">
+			<h2 class="titulo_seccion centrar">We offer a wide selection of spa services</h2>
+			<div class="linea_seccion">
+				<div class="linea_rosa_centro"></div>
+			</div>
+
+			<div class="contenedor_servicios">
+				<article class="tarjeta_servicio">
+					<figure class="imagen_servicio">
+						<img src="img/slide1.jpg" alt="Wellness">
+					</figure>
+					<div class="info_servicio">
+						<h3 class="titulo_servicio">Wellness</h3>
+						<div class="linea_servicio"></div>
+						<p class="texto_servicio">
+							Our product is fully personalized and well balanced for all age of customers or adults. We
+							maintain the standards by lorem ipsum and certified by dolor set ame.
+						</p>
+					</div>
+				</article>
+
+				<article class="tarjeta_servicio">
+					<figure class="imagen_servicio">
+						<img src="img/spa8.jpg" alt="Beauty">
+					</figure>
+					<div class="info_servicio">
+						<h3 class="titulo_servicio">Beauty</h3>
+						<div class="linea_servicio"></div>
+						<p class="texto_servicio">
+							Our product is fully personalized and well balanced for all age of customers or adults. We
+							maintain the standards by lorem ipsum and certified by dolor set ame.
+						</p>
+					</div>
+				</article>
+
+				<article class="tarjeta_servicio">
+					<figure class="imagen_servicio">
+						<img src="img/spa5.jpg" alt="Massage">
+					</figure>
+					<div class="info_servicio">
+						<h3 class="titulo_servicio">Massage</h3>
+						<div class="linea_servicio"></div>
+						<p class="texto_servicio">
+							Our product is fully personalized and well balanced for all age of customers or adults. We
+							maintain the standards by lorem ipsum and certified by dolor set ame.
+						</p>
+					</div>
+				</article>
+			</div>
+		</div>
+	</section>
+
+	<section class="seccion_ofertas">
+		<div class="ancho">
+			<h2 class="titulo_ofertas centrar">THESE AMAZING SPA OFFERS</h2>
+			<div class="lineas_ofertas">
+				<div class="linea_oferta"></div>
+				<div class="linea_oferta"></div>
+			</div>
+
+			<div class="contenedor_ofertas">
+				<div class="item_oferta clipped">
+					<span class="texto_oferta">HAIRDRESSING</span>
+				</div>
+				<div class="item_oferta clipped">
+					<span class="texto_oferta">BODY TREATMENT</span>
+				</div>
+				<div class="item_oferta clipped">
+					<span class="texto_oferta">MASSAGES</span>
+				</div>
+				<div class="item_oferta clipped">
+					<span class="texto_oferta">COSMETICES</span>
+				</div>
+			</div>
+
+			<div class="contenedor_video">
+				<iframe width="1128" height="635" src="https://www.youtube.com/embed/p--7Pemb3fs"
+					title="✦ Un día en el spa ✦" frameborder="0"
+					allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+					referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+			</div>
+		</div>
+	</section>
+
+	<section class="seccion_parallax"></section>
+
+	<section class="seccion_galeria" id="projects">
+		<div class="ancho">
+			<h2 class="titulo_seccion centrar">Massage Rituals</h2>
+			<div class="linea_seccion">
+				<div class="linea_rosa_centro"></div>
+			</div>
+
+			<div class="contenedor_galeria">
+				<a class="enlace_galeria" href="img/slide2.jpg" data-fancybox="rituales"
+					data-caption="Massage Ritual 1">
+					<img class="imagen_galeria" src="img/slide2.jpg" alt="Massage Ritual 1">
+					<div class="capa_galeria">
+						<span class="circulo_galeria">
+							<i class="fa-solid fa-link"></i>
+						</span>
+					</div>
+				</a>
+				<a class="enlace_galeria" href="img/slide3.jpg" data-fancybox="rituales"
+					data-caption="Massage Ritual 2">
+					<img class="imagen_galeria" src="img/slide3.jpg" alt="Massage Ritual 2">
+					<div class="capa_galeria">
+						<span class="circulo_galeria">
+							<i class="fa-solid fa-link"></i>
+						</span>
+					</div>
+				</a>
+				<a class="enlace_galeria" href="img/spa1.jpg" data-fancybox="rituales" data-caption="Massage Ritual 3">
+					<img class="imagen_galeria" src="img/spa1.jpg" alt="Massage Ritual 3">
+					<div class="capa_galeria">
+						<span class="circulo_galeria">
+							<i class="fa-solid fa-link"></i>
+						</span>
+					</div>
+				</a>
+				<a class="enlace_galeria" href="img/spa7.jpg" data-fancybox="rituales" data-caption="Massage Ritual 4">
+					<img class="imagen_galeria" src="img/spa7.jpg" alt="Massage Ritual 4">
+					<div class="capa_galeria">
+						<span class="circulo_galeria">
+							<i class="fa-solid fa-link"></i>
+						</span>
+					</div>
+				</a>
+				<a class="enlace_galeria" href="img/spa8.jpg" data-fancybox="rituales" data-caption="Massage Ritual 5">
+					<img class="imagen_galeria" src="img/spa8.jpg" alt="Massage Ritual 5">
+					<div class="capa_galeria">
+						<span class="circulo_galeria">
+							<i class="fa-solid fa-link"></i>
+						</span>
+					</div>
+				</a>
+				<a class="enlace_galeria" href="img/spa3.jpeg" data-fancybox="rituales" data-caption="Massage Ritual 6">
+					<img class="imagen_galeria" src="img/spa3.jpeg" alt="Massage Ritual 6">
+					<div class="capa_galeria">
+						<span class="circulo_galeria">
+							<i class="fa-solid fa-link"></i>
+						</span>
+					</div>
+				</a>
+			</div>
+		</div>
+	</section>
+
+	<section class="seccion_equipo" id="team">
+		<div class="ancho">
+			<h2 class="titulo_seccion centrar">Meet Our Team</h2>
+			<div class="linea_seccion">
+				<div class="linea_rosa_centro"></div>
+			</div>
+
+			<div class="contenedor_equipo">
+				<article class="tarjeta_equipo centrar">
+					<figure class="imagen_equipo">
+						<img src="img/team-1.jpg" alt="Eliot Hananiah">
+					</figure>
+					<div class="info_equipo">
+						<h3 class="nombre_equipo">Eliot Hananiah</h3>
+						<p class="puesto_equipo">President</p>
+						<p class="texto_equipo">Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do.</p>
+						<a class="correo_equipo" href="mailto:info@example.com">
+							<i class="fa-solid fa-envelope"></i>
+							<span>info@example.com</span>
+						</a>
+						<div class="redes_equipo">
+							<a class="enlace_red" href="#"><i class="fa-brands fa-facebook-f"></i></a>
+							<a class="enlace_red" href="#"><i class="fa-brands fa-twitter"></i></a>
+							<a class="enlace_red" href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+						</div>
+					</div>
+				</article>
+
+				<article class="tarjeta_equipo centrar">
+					<figure class="imagen_equipo">
+						<img src="img/team-2.jpg" alt="Chaz Cuthbert">
+					</figure>
+					<div class="info_equipo">
+						<h3 class="nombre_equipo">Chaz Cuthbert</h3>
+						<p class="puesto_equipo">Manager</p>
+						<p class="texto_equipo">Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do.</p>
+						<a class="correo_equipo" href="mailto:info@example.com">
+							<i class="fa-solid fa-envelope"></i>
+							<span>info@example.com</span>
+						</a>
+						<div class="redes_equipo">
+							<a class="enlace_red" href="#"><i class="fa-brands fa-facebook-f"></i></a>
+							<a class="enlace_red" href="#"><i class="fa-brands fa-twitter"></i></a>
+							<a class="enlace_red" href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+						</div>
+					</div>
+				</article>
+
+				<article class="tarjeta_equipo centrar">
+					<figure class="imagen_equipo">
+						<img src="img/team-3.jpg" alt="Matthew Neil">
+					</figure>
+					<div class="info_equipo">
+						<h3 class="nombre_equipo">Matthew Neil</h3>
+						<p class="puesto_equipo">Engineer</p>
+						<p class="texto_equipo">Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do.</p>
+						<a class="correo_equipo" href="mailto:info@example.com">
+							<i class="fa-solid fa-envelope"></i>
+							<span>info@example.com</span>
+						</a>
+						<div class="redes_equipo">
+							<a class="enlace_red" href="#"><i class="fa-brands fa-facebook-f"></i></a>
+							<a class="enlace_red" href="#"><i class="fa-brands fa-twitter"></i></a>
+							<a class="enlace_red" href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+						</div>
+					</div>
+				</article>
+
+				<article class="tarjeta_equipo centrar">
+					<figure class="imagen_equipo">
+						<img src="img/team-1.jpg" alt="Eliot Hananiah">
+					</figure>
+					<div class="info_equipo">
+						<h3 class="nombre_equipo">Eliot Hananiah</h3>
+						<p class="puesto_equipo">President</p>
+						<p class="texto_equipo">Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do.</p>
+						<a class="correo_equipo" href="mailto:info@example.com">
+							<i class="fa-solid fa-envelope"></i>
+							<span>info@example.com</span>
+						</a>
+						<div class="redes_equipo">
+							<a class="enlace_red" href="#"><i class="fa-brands fa-facebook-f"></i></a>
+							<a class="enlace_red" href="#"><i class="fa-brands fa-twitter"></i></a>
+							<a class="enlace_red" href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+						</div>
+					</div>
+				</article>
+			</div>
+		</div>
+	</section>
+
+	<section class="seccion_meditacion" id="news">
+		<div class="ancho">
+			<div class="cuadro_meditacion centrar animacion_izquierda">
+				<p class="texto_meditacion">
+					Practiced for thousands of years, meditation is a tool for rediscovering the body’s own inner
+					intelligence. Primordial Sound Meditation uses individually selected sounds of nature called mantras
+					to disconnect us from the activity of life. Practicing Meditation on a daily basis will help you.
+				</p>
+			</div>
+
+			<div class="contenedor_beneficios">
+				<article class="tarjeta_beneficio centrar animacion_izquierda">
+					<h3 class="titulo_beneficio">Relaxation</h3>
+					<p class="texto_beneficio">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod
+						tempor incididunt ut labore.</p>
+				</article>
+				<article class="tarjeta_beneficio centrar animacion_derecha">
+					<h3 class="titulo_beneficio">Wellness</h3>
+					<p class="texto_beneficio">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod
+						tempor incididunt ut labore.</p>
+				</article>
+				<article class="tarjeta_beneficio centrar animacion_izquierda">
+					<h3 class="titulo_beneficio">Meditation</h3>
+					<p class="texto_beneficio">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod
+						tempor incididunt ut labore.</p>
+				</article>
+			</div>
+
+			<div class="video_meditacion animacion_derecha">
+				<iframe width="560" height="315" src="https://www.youtube.com/embed/h3gzjiKhP4g?si=wpvNB5cm3HmYjTwC"
+					title="YouTube video player" frameborder="0"
+					allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+					referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+			</div>
+		</div>
+	</section>
+
+	<section class="seccion_testimonios">
+		<div class="ancho">
+			<h2 class="titulo_seccion centrar">Testimonials</h2>
+			<div class="linea_seccion">
+				<div class="linea_rosa_centro"></div>
+			</div>
+
+			<div id="carousel" class="carrusel_testimonios">
+				<div id="slide-container" class="contenedor_testimonios">
+					<article class="slide tarjeta_testimonio centrar" data-slideindex="0">
+						<img class="foto_testimonio" src="img/testimonio1.jpg" alt="Astley Fletcher">
+						<h3 class="nombre_testimonio">Astley Fletcher</h3>
+						<p class="texto_testimonio">
+							Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut
+							labore et dolore magna aliqua.
+						</p>
+					</article>
+
+					<article class="slide tarjeta_testimonio centrar" data-slideindex="1">
+						<img class="foto_testimonio" src="img/testimonio2.jpg" alt="Mark Anterson">
+						<h3 class="nombre_testimonio">Mark Anterson</h3>
+						<p class="texto_testimonio">
+							Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut
+							labore et dolore magna aliqua.
+						</p>
+					</article>
+
+					<article class="slide tarjeta_testimonio centrar" data-slideindex="2">
+						<img class="foto_testimonio" src="img/testimonio3.jpg" alt="Water Damage Repair">
+						<h3 class="nombre_testimonio">Water Damage Repair</h3>
+						<p class="texto_testimonio">
+							Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut
+							labore et dolore magna aliqua.
+						</p>
+					</article>
+
+					<article class="slide tarjeta_testimonio centrar" data-slideindex="3">
+						<img class="foto_testimonio" src="img/testimonio4.jpg" alt="Sarah Jenkins">
+						<h3 class="nombre_testimonio">Sarah Jenkins</h3>
+						<p class="texto_testimonio">
+							Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut
+							labore et dolore magna aliqua.
+						</p>
+					</article>
+
+					<article class="slide tarjeta_testimonio centrar" data-slideindex="4">
+						<img class="foto_testimonio" src="img/testimonio5.jpg" alt="Laura Méndez">
+						<h3 class="nombre_testimonio">Laura Méndez</h3>
+						<p class="texto_testimonio">
+							Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut
+							labore et dolore magna aliqua.
+						</p>
+					</article>
+
+					<article class="slide tarjeta_testimonio centrar" data-slideindex="5">
+						<img class="foto_testimonio" src="img/testimonio6.jpg" alt="Carlos Rivera">
+						<h3 class="nombre_testimonio">Carlos Rivera</h3>
+						<p class="texto_testimonio">
+							Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut
+							labore et dolore magna aliqua.
+						</p>
+					</article>
+
+					<article class="slide tarjeta_testimonio centrar" data-slideindex="6">
+						<img class="foto_testimonio" src="img/testimonio7.jpg" alt="Elena Torres">
+						<h3 class="nombre_testimonio">Elena Torres</h3>
+						<p class="texto_testimonio">
+							Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut
+							labore et dolore magna aliqua.
+						</p>
+					</article>
+				</div>
+
+				<div class="botones_carrusel">
+					<span id="back-button" class="boton_carrusel">
+						<i class="fa-solid fa-circle-arrow-left"></i>
+					</span>
+					<span id="forward-button" class="boton_carrusel">
+						<i class="fa-solid fa-circle-arrow-right"></i>
+					</span>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="seccion_acordeon">
+		<div class="ancho">
+			<h2 class="titulo_seccion centrar">Frequently Asked Questions</h2>
+			<div class="linea_seccion">
+				<div class="linea_rosa_centro"></div>
+			</div>
+
+			<div class="acordeon">
+				<div class="acordeon_item">
+					<div class="acordeon_titulo">
+						<h3 class="texto_acordeon_titulo">What spa and massage services do you offer?</h3>
+						<i class="fa-solid fa-circle-arrow-down icono_acordeon"></i>
+					</div>
+					<article class="acordeon_contenido">
+						<p class="texto_acordeon">
+							Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut
+							labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+							laboris.
+						</p>
+					</article>
+				</div>
+
+				<div class="acordeon_item">
+					<div class="acordeon_titulo">
+						<h3 class="texto_acordeon_titulo">How can I schedule an appointment?</h3>
+						<i class="fa-solid fa-circle-arrow-down icono_acordeon"></i>
+					</div>
+					<article class="acordeon_contenido">
+						<p class="texto_acordeon">
+							Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in
+							reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+						</p>
+					</article>
+				</div>
+
+				<div class="acordeon_item">
+					<div class="acordeon_titulo">
+						<h3 class="texto_acordeon_titulo">What are your opening hours and location?</h3>
+						<i class="fa-solid fa-circle-arrow-down icono_acordeon"></i>
+					</div>
+					<article class="acordeon_contenido">
+						<p class="texto_acordeon">
+							Lorem ipsum dolor sit amet, consectetur adipiscing elit. Excepteur sint occaecat cupidatat
+							non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+						</p>
+					</article>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<footer class="pie_pagina" id="contact">
+		<div class="ola_footer">
+			<svg viewBox="0 0 500 150" preserveAspectRatio="none" class="svg_ola">
+				<path d="M-56.71,-44.88 C149.99,150.00 328.72,-57.70 564.05,15.30 L500.00,150.00 L0.00,150.00 Z"
+					class="trazo_ola"></path>
+			</svg>
+		</div>
+
+		<div class="contenido_footer">
+			<div class="ancho contenedor_footer">
+				<a class="enlace_logo_footer" href="index.html">
+					<img class="logo_footer" src="img/logo-footer.png" alt="Beauty Spa">
+				</a>
+
+				<div class="redes_footer">
+					<a class="icono_red_footer" href="#" aria-label="Instagram">
+						<i class="fa-brands fa-instagram"></i>
+					</a>
+					<a class="icono_red_footer" href="#" aria-label="Facebook">
+						<i class="fa-brands fa-facebook-f"></i>
+					</a>
+					<a class="icono_red_footer" href="#" aria-label="Twitter">
+						<i class="fa-brands fa-twitter"></i>
+					</a>
+				</div>
+			</div>
+		</div>
+	</footer>
+
+	<a href="#inicio" id="boton_subir" class="boton_subir" aria-label="Subir al inicio">
+		<i class="fa-solid fa-circle-arrow-up"></i>
+	</a>
+
+	<section id="modal" class="fondo_modal">
+		<div class="contenido_modal">
+			<div class="alineacion_cerrar">
+				<i id="cerrar_modal" class="cerrar_modal fa-solid fa-circle-xmark"></i>
+			</div>
+			<h2 class="titulo_modal centrar">WE PROVIDE Welcome to Spa</h2>
+			<div class="linea_modal">
+				<div class="linea_rosa_centro"></div>
+			</div>
+
+			<form name="contenedorformulario" id="formulario_modal" class="caja_formulario">
+				<div class="campos_formulario">
+					<div class="columna_izquierda">
+						<input class="campo_texto" type="text" name="nombre" id="nombre_formulario" placeholder="Name*">
+						<input class="campo_texto" type="email" name="email" id="correo_formulario"
+							placeholder="Email *">
+						<select class="campo_texto" name="servicio" id="servicio_formulario">
+							<option value="">Select Service</option>
+							<option value="Wellness">Wellness</option>
+							<option value="Beauty">Beauty</option>
+							<option value="Massage">Massage</option>
+							<option value="Hairdressing">Hairdressing</option>
+							<option value="Body Treatment">Body Treatment</option>
+						</select>
+					</div>
+					<div class="columna_derecha">
+						<textarea class="campo_area" name="mensaje" id="mensaje_formulario"
+							placeholder="Message*"></textarea>
+					</div>
+				</div>
+				<button type="button" class="boton_enviar" onclick="valida_envia()">Submit Now</button>
+			</form>
+		</div>
+	</section>
+
+
+
+
+
+
+
+
+
+
+	<script src="javascript/wow.min.js"></script>
+	<script src="javascript/carrousel.js"></script>
+	<script src="javascript/responsiveslides.js"></script>
+	<script>
+		$(function () {
+			$("#slider4").responsiveSlides({
+				auto: false,
+				pager: false,
+				nav: true,
+				speed: 500,
+				namespace: "callbacks",
+				prevText: '<i class="fa-solid fa-circle-arrow-left"></i>',
+				nextText: '<i class="fa-solid fa-circle-arrow-right"></i>'
+			});
+		});
+
+		$("#boton_modal").click(function (e) {
+			e.preventDefault();
+			$("#modal").addClass("mostrar");
+		});
+
+		$("#cerrar_modal").click(function () {
+			$("#modal").removeClass("mostrar");
+		});
+
+		window.onclick = function (event) {
+			if (event.target == document.getElementById("modal")) {
+				$("#modal").removeClass("mostrar");
+			}
+		};
+
+		document.addEventListener("keydown", function (event) {
+			if (event.key === "Escape") {
+				$("#modal").removeClass("mostrar");
+			}
+		});
+
+		Fancybox.bind('[data-fancybox="rituales"]', {});
+
+		$(".acordeon_titulo").click(function () {
+			var t = $(this);
+			var tp = t.next();
+			tp.slideToggle();
+		});
+
+		$("#boton_menu").click(function () {
+			$(".navegacion_principal").slideToggle();
+		});
+
+		function valida_envia() {
+			if (document.contenedorformulario.nombre.value.length == 0) {
+				alert("Tienes que escribir tu NOMBRE");
+				document.contenedorformulario.nombre.focus();
+				return 0;
+			}
+			if (document.contenedorformulario.email.value.length == 0) {
+				alert("Tienes que escribir tu CORREO");
+				document.contenedorformulario.email.focus();
+				return 0;
+			}
+			if (document.contenedorformulario.servicio.value.length == 0) {
+				alert("Tienes que seleccionar un SERVICIO");
+				document.contenedorformulario.servicio.focus();
+				return 0;
+			}
+			if (document.contenedorformulario.mensaje.value.length == 0) {
+				alert("Tienes que escribir tu MENSAJE");
+				document.contenedorformulario.mensaje.focus();
+				return 0;
+			}
+			alert("Formulario enviado correctamente");
+			document.contenedorformulario.submit();
+		}
+	</script>
+</body>
+
+</html>
